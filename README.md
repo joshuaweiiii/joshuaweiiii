@@ -4,7 +4,7 @@
 └─$ whoami
 
 Joshua Wei<br>
-Data Science | Data Engineering | Cybersecurity
+Data Engineering | AI & Machine Learning | Data Science
 
 └─$ current_focus
 
